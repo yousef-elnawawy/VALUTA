@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Sans", monospace;
+}
+
+body {
+  background-color: #f0eee6;
+  color: #1b1c17;
+  font-family: var(--font-sans);
+}
+
+.hero-pattern {
+  background-image: radial-gradient(circle at 100% 0%, #ffc16c 0%, transparent 40%),
+                    radial-gradient(circle at 0% 100%, #d97757 0%, transparent 40%);
+  opacity: 0.12;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f6f4ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #dbc1b9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #88726c;
+}

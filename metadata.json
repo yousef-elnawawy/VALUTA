@@ -1,0 +1,8 @@
+{
+  "name": "مُحوِّل - محول العملات",
+  "description": "تطبيق متطور وعصري لتحويل ومقارنة العملات والتحليل التاريخي لأسعار الصرف بدقة وأناقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
